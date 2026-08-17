@@ -1,0 +1,6 @@
+skew,k,n_events,exact_match_20k_prefix,bound_ok,max_error_ratio,throughput_events_per_s
+0.0,20,200000,True,True,0.16593,68982.9
+0.5,20,200000,True,True,0.166559,70958.9
+1.0,20,200000,True,True,0.127157,78770.9
+1.5,20,200000,True,True,0.000371,134346.3
+2.0,20,200000,True,True,4e-06,1230268.0
